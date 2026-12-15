@@ -1,0 +1,38 @@
+# Dependências e artefatos gerados (reconstruídos dentro da imagem)
+node_modules/
+dist/
+
+# Versionamento e configurações locais
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+
+# Segredos e estado de infraestrutura — nunca entram no contexto de build
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+infra/
+terraform/
+
+# Documentação, evidências e instruções de IA (não fazem parte da imagem)
+*.md
+evidencias/
+docs/
+
+# Arquivos do próprio Docker/Compose
+Dockerfile
+.dockerignore
+compose.yaml
+docker-compose*.yml
+
+# Logs
+*.log
+npm-debug.log*
